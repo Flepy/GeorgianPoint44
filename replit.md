@@ -12,9 +12,10 @@ Preferred communication style: Simple, everyday language.
 
 - **Multilingual Support**: Added support for English, Russian, and Azerbaijani languages with complete translations
 - **Contact Information**: Updated phone number to +994 51 700 70 75
-- **Vercel Deployment**: Configured project for easy deployment on Vercel platform with proper build settings
+- **Vercel/Netlify Deployment**: Configured project for easy deployment on both Vercel and Netlify platforms with proper build settings
 - **Client Separation**: Created separate client configuration for static site deployment
-- **Dependency Fix**: Removed problematic tw-animate-css package causing Vercel build failures - using standard tailwindcss-animate instead
+- **Dependency Fix**: Removed problematic tw-animate-css package causing build failures - using standard tailwindcss-animate instead
+- **Netlify Configuration**: Added netlify.toml with optimized build settings and SPA redirect rules
 
 ## System Architecture
 
